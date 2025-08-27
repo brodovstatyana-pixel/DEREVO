@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Повал деревьев Могилёв</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main-container">
+    <div class="title-box">
+      <h1>Повал деревьев Могилёв</h1>
+    </div>
+    <div class="button-row">
+      <button class="info-button" onclick="togglePrice(this)">цена</button>
+      <button class="info-button" onclick="togglePhone(this)">позвонить</button>
+    </div>
+  </div>
+
+  <script>
+    function togglePrice(button) {
+      button.innerText = button.innerText === "цена" ? "100 BYN" : "цена";
+    }
+
+    function togglePhone(button) {
+      button.innerText = button.innerText === "позвонить" ? "+375291212046" : "позвонить";
+    }
+  </script>
+</body>
+</html>
